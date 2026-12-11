@@ -68,8 +68,8 @@ body {
     text-transform: uppercase;
     text-align: center;
     background: linear-gradient(to right,
-    #fc72ff, #8f68ff, #fa1d96,
-    #8f68ff, #fc72ff);
+    #ffffff, #89898a, #474747,
+    #e2d8ff, #3f3e3f);
     background-size: 200%;
     background-clip: text;
     -webkit-background-clip: text;
@@ -141,7 +141,7 @@ body {
     border-radius: 25px;
     background-color: rgb(0, 0, 0);
     backdrop-filter: blur(800px);
-    box-shadow: 0 0 40px 15px #7a00ff;
+    box-shadow: 0 0 40px 15px #ffffff;
     min-width: 344px;
   }
   .wrap {
@@ -169,7 +169,7 @@ body {
     padding-inline: 12px;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
-    background-color: #ff02dd;
+    background-color: #f9f6fbb3;
   }
   .title {
     display: flex;
@@ -181,7 +181,7 @@ body {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    color: #ffffff;
+    color: #000000;
   }
   .title > svg {
     height: 18px;
@@ -239,7 +239,7 @@ body {
     color: #575757;
   }
   .pre code:nth-child(2) {
-    color: #e34ba9;
+    color: #72696f;
   }
   .cmd {
     height: 19px;
@@ -264,7 +264,7 @@ body {
     height: 100%;
     overflow: hidden;
     background-color: transparent;
-    border-right: 0.15em solid #e34ba9;
+    border-right: 0.15em solid #000000;
     animation: cursor 0.5s step-end infinite alternate, blinking 0.4s infinite;
   }
   
@@ -320,9 +320,10 @@ body {
         font-size: 18px;
     }
     .logo {
-        max-height: 70px;
-        padding: 20px;
-        margin-left: 85px;
+        max-height: 100px;
+        padding: 0px;
+        margin-left: 0px;
+        max-height: 170px;
     }
 }
 
@@ -338,7 +339,7 @@ body {
 .barra {
     height: 3px;
     width: 25px;
-    background-color: #fa1d96;
+    background-color: #ffffff;
     margin: 3px 15px;
 }
 
@@ -386,7 +387,7 @@ body {
     color: white;
     border: 2px solid #eee;
     border-radius: 15px;
-    border-color: #fa1d96;
+    border-color: #ffffff;
     padding: 20px;
     justify-content: space-around;
     text-decoration: none;
@@ -399,11 +400,11 @@ body {
 }
 
 .boton-categoria:hover {
-    background-color: #fa1d96;
-    border-color: #fa1d96;
+    background-color: #868385;
+    border-color: #000000;
 }
 .logo-marca {
-    width: 140px; /* Ajusta el tamaño de la imagen */
+    width: 113px; /* Ajusta el tamaño de la imagen */
     height: auto;
     display: block;
     margin: 0 auto;
@@ -427,7 +428,7 @@ body {
 }
 
 .nombre-marca {
-  margin-top: -15px;
+  margin-top: 0px;
   font-size: 14px;
   font-weight: bold;
   color: #e2e2e2; /* Cambia el color si deseas */
