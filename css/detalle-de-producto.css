@@ -92,7 +92,7 @@
 }
 
 .btn-comprar:hover {
-    background-color: #63df2a;
+    background-color: #6b6b6b;
 }
 
 .btn-agregar-carrito {
@@ -133,11 +133,11 @@
 }
 
 .talla:hover {
-    background-color: #ff2b6b;
+    background-color: #636262;
 }
 
 .talla.activa {
-    background-color: #ff2b6b;
+    background-color: #5c5b5b;
     color: #fff;
 }
 
@@ -147,7 +147,7 @@
 }
 
 .disponible:hover {
-    background-color: #ff2b6b;
+    background-color: #636363;
 }
 
 
